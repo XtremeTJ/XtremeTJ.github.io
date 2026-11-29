@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="MailMessenger 如何访问、使用、保存和分享用户数据，以及如何撤销授权和删除本地副本。">
+  <title>隐私政策 | MailMessenger</title>
+  <link rel="icon" href="logo.png" type="image/png">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <a class="skip" href="#content">跳到正文</a>
+  <header class="shell site-header">
+    <a class="brand" href="./"><img src="logo.png" alt="" width="36" height="36">MailMessenger</a>
+    <nav aria-label="网站导航">
+      <a href="privacy.html" aria-current="page">隐私政策</a>
+      <a href="terms.html">服务条款</a>
+    </nav>
+  </header>
+  <main id="content" class="shell document">
+    <h1>隐私政策</h1>
+    <p class="intro">本政策说明 MailMessenger Windows 客户端和本网站如何处理数据。</p>
+    <h2>访问哪些数据</h2>
+    <p>你在 Google 授权页面同意后，MailMessenger 根据获准的权限访问以下数据。程序使用 Google 返回的授权令牌连接服务。</p>
+    <ul>
+      <li><strong>Gmail</strong>：读取邮件标题、正文、收发件地址、附件、标签和邮件状态，用于收取、查阅、搜索、整理和回复邮件。发送、设置已读或旗标以及移动邮件等操作会同步到 Gmail。</li>
+      <li><strong>Google 日历</strong>：读取日历和事件，包括时间、地点、说明、参与者与重复规则，用于显示日程，并同步你执行的事件新增、编辑、删除和共享操作。</li>
+      <li><strong>Google 联系人</strong>：读取并同步联系人和分组，包括姓名、邮箱、电话、地址、组织信息和照片，用于管理通讯录、搜索及补全收件地址。</li>
+    </ul>
+    <h2>保存和保护</h2>
+    <p>同步的数据和草稿保存在本机 SQLite 数据文件中，用于离线访问。你可以在设置中迁移或导出数据库。迁移会保留原文件作为备份，导出文件也由你自行管理。OAuth 凭据使用 Windows 用户级数据保护。数据库和导出的文件可通过 Windows 文件权限及设备加密保护。</p>
+    <h2>数据传输和分享</h2>
+    <p>桌面程序直接与所连接的服务商通信。邮件正文、附件、日历和联系人数据不会上传到 MailMessenger 开发者运营的服务器。发送邮件、邀请参与者或共享日历时，服务商会按你的操作把相应内容提供给你指定的对象。</p>
+    <p>邮件中的外部图片可能向图片提供方发起网络请求。若你开启 Gravatar 查询，程序会向 Gravatar 发送邮箱地址的 SHA-256 摘要来查找公开头像。</p>
+    <p>本网站由 GitHub Pages 托管，网站无登录表单，也未嵌入分析或广告脚本。GitHub 对网站访问的处理请见 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub 隐私声明</a>。</p>
+    <h2>撤销授权和删除本地数据</h2>
+    <ol>
+      <li>打开 <a href="https://myaccount.google.com/connections">Google 账号的第三方连接</a>，选择 MailMessenger 并移除访问权限。此前下载到本机的副本仍会保留。</li>
+      <li>如需清除本地副本，先退出 MailMessenger，包括后台接收进程。在「设置 → 数据文件」确认当前目录后，删除该目录中的 <code>MailMessenger.sqlite</code> 和同名 <code>-wal</code>、<code>-shm</code> 文件（如果存在）。这会清除该数据库内所有账号的本地记录及草稿。还需自行清除导出备份和迁移前留下的旧副本。</li>
+      <li>Google 账号中保存的邮件、日历和联系人可在 Google 对应服务中管理。删除本机数据库不会删除 Google 端的数据。</li>
+    </ol>
+    <h2>Google Limited Use 承诺</h2>
+    <p>MailMessenger 对通过 Google API 获得的信息的使用和传输遵守 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 服务用户数据政策</a>及其 Limited Use 要求。应用将这些数据用于上述可见功能，不出售数据，不将其用于广告投放或训练通用 AI 模型。</p>
+    <h2>联系</h2>
+    <p>如有隐私或数据删除相关问题，请通过 MailMessenger 在 Google 授权页面列出的用户支持邮箱联系开发者。</p>
+  </main>
+  <footer class="shell site-footer"><a href="./">MailMessenger</a><span>Windows 桌面客户端</span></footer>
+</body>
+</html>
