@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="MailMessenger 如何访问、使用、保存和分享用户数据，以及如何撤销授权和删除本地副本。">
+  <title>隐私政策 | MailMessenger</title>
+  <link rel="icon" href="../logo.png" type="image/png">
+  <link rel="stylesheet" href="../site.css">
+</head>
+<body>
+  <a class="skip" href="#content">跳到正文</a>
+  <header class="shell site-header">
+    <a class="brand" href="./"><img src="../logo.png" alt="" width="36" height="36">MailMessenger</a>
+    <nav aria-label="网站导航">
+      <a href="privacy.html" aria-current="page">隐私政策</a>
+      <a href="terms.html">服务条款</a>
+      <a href="../privacy.html" lang="en">English</a>
+    </nav>
+  </header>
+  <main id="content" class="shell document">
+    <h1>隐私政策</h1>
+    <p>生效日期：2026 年 12 月 24 日。本政策说明 MailMessenger Windows 客户端和本网站如何处理数据。如中英文版本有出入，以英文版为准。</p>
+
+    <h2>概要</h2>
+    <ul>
+      <li>MailMessenger 是桌面程序，没有自己的服务器。你的邮件、日历和联系人在你的电脑和你连接的邮件服务商之间直接同步。</li>
+      <li>开发者收不到、看不到、也不保存你的任何邮件、日历、联系人或账户数据。</li>
+      <li>程序不含广告、统计分析或使用追踪，不出售或出租数据。</li>
+    </ul>
+
+    <h2>访问哪些 Google 用户数据</h2>
+    <p>你在 Google 授权页同意后，MailMessenger 用 Google 发给你电脑的授权令牌直接调用 Google 接口：</p>
+    <ul>
+      <li><strong>Gmail（<code>gmail.modify</code>）</strong>：读取邮件标题、正文、收发件地址、附件、标签和状态，用于阅读、搜索和整理邮件；发送你写的邮件；同步你做的修改（已读/未读、旗标、标签、移到废纸篓或垃圾邮件、举报垃圾邮件）。</li>
+      <li><strong>Gmail 设置（<code>gmail.settings.basic</code>）</strong>：创建和更新黑名单、白名单对应的 Gmail 过滤器，让被阻止的发件人在 Google 端也被过滤。只修改 MailMessenger 自己创建的过滤器。</li>
+      <li><strong>Google 日历（<code>calendar</code>）</strong>：读取日历和事件（时间、地点、说明、参与者、重复规则）用于显示，并保存你新建、编辑、删除或共享的事件。</li>
+      <li><strong>Google 联系人（<code>contacts</code>）</strong>：读取并同步联系人和分组（姓名、邮箱、电话、地址、单位、照片），用于显示通讯录和补全收件人，并保存你做的修改。</li>
+    </ul>
+    <p>你可以在「设置 → 账户」中为某个账户关闭邮件、日历或联系人；关闭后不再同步，本机副本也会删除。</p>
+
+    <h2>保存和保护</h2>
+    <p>同步的数据和草稿保存在电脑上的本地 SQLite 数据库中，以便离线使用。登录令牌使用 Windows 用户级数据保护。你可以在设置中迁移或导出数据库，导出的文件和备份由你自行保管。设备上的这些文件受磁盘加密（如 BitLocker）和你的 Windows 账户保护。</p>
+
+    <h2>保存多久</h2>
+    <p>本机副本会一直保留，直到你在程序中移除账户、关闭该类数据、删除数据文件或卸载程序。在 Google 端删除的内容，会在下次同步时从本机副本中移除。开发者从未收到数据，因此也没有任何副本。</p>
+
+    <h2>分享和传输</h2>
+    <p>Google 用户数据不会传给开发者。你执行操作时（发送邮件、邀请参与者、共享日历）数据会发回 Google，由 Google 送达你指定的对象。</p>
+    <p>有两个可选功能会把其中一小部分发给其他服务，只用于向你显示结果：</p>
+    <ul>
+      <li><strong>地图和地点搜索。</strong>打开带有地址的事件或联系人，或输入事件地点时，该地点或地址的文字会发送给地点搜索服务（基于 OpenStreetMap 的 Photon；填了自己的密钥时用 Azure Maps），以便在地图上定位，然后从 OpenFreeMap 加载该区域的地图。不会发送事件标题、参与者、联系人姓名或你的账户。可在设置中关闭「输入地点时搜索并提示」来停用。</li>
+      <li><strong>Gravatar 头像。</strong>默认关闭，由你开启。程序向 Gravatar 发送发件人或联系人邮箱地址的 SHA-256 摘要（不是地址本身）以查找公开头像。</li>
+    </ul>
+    <p>你选择用网页地图打开地点时，地点文字会传给你在浏览器中选用的地图网站。</p>
+    <p>程序可能发出的其他网络请求：</p>
+    <ul>
+      <li>允许加载远程图片时，邮件中的图片会从发件方服务器加载（可在设置中关闭）。</li>
+      <li>添加非 Google 邮箱时，可能用邮箱域名查询 Mozilla Thunderbird 服务器数据库以获取服务器设置。</li>
+      <li>邮件或 PDF 带有数字签名时，可能联系证书颁发机构，查询证书是否已被吊销。</li>
+      <li>签署 PDF 并加时间戳时，签名的摘要会发送到时间戳服务器，文件本身不会发送。</li>
+    </ul>
+
+    <h2>Google API 服务用户数据政策（Limited Use）</h2>
+    <p>MailMessenger 对通过 Google API 获得的信息的使用及向其他应用的传输，将遵守 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 服务用户数据政策</a>，包括其中的 Limited Use 要求。Google 用户数据只用于上面所述、用户可见的邮件、日历和联系人功能；不用于广告，不出售，不由人工阅读，也不用于开发、改进或训练通用或非个性化的 AI 或机器学习模型。</p>
+
+    <h2>撤销授权和删除数据</h2>
+    <ul>
+      <li>撤销授权：在程序中移除 Google 账户时，会同时撤销程序在 Google 端的权限。也可以随时打开 Google 账号的<a href="https://myaccount.google.com/connections">第三方连接</a>页面，选择 MailMessenger 并移除访问权限。</li>
+      <li>删除某个账户的本机副本：在「设置 → 账户」中点「移除账户」。删除全部：先退出 MailMessenger（包括后台收件），然后删除「设置 → 隐私与数据」中显示的数据文件夹里的 <code>MailMessenger.sqlite</code> 及同名 <code>-wal</code>、<code>-shm</code> 文件，并删除你导出的备份。卸载程序也会删除数据文件夹（迁移到别处的除外）。</li>
+      <li>删除本机数据不会删除 Google 账号中的任何内容。</li>
+    </ul>
+
+    <h2>本网站</h2>
+    <p>本网站由 GitHub Pages 托管，没有登录、表单、统计分析或广告。GitHub 如何处理网站访问请见 GitHub 隐私声明。</p>
+
+    <h2>儿童</h2>
+    <p>MailMessenger 不面向 13 岁以下儿童。</p>
+
+    <h2>变更</h2>
+    <p>本政策如有变更，新版本会发布在本页并更新生效日期。</p>
+
+    <h2>联系</h2>
+    <p>如有隐私问题或数据请求，请发邮件至 <a href="mailto:lemontjstudio@gmail.com">lemontjstudio@gmail.com</a> 联系开发者。</p>
+  </main>
+  <footer class="shell site-footer"><a href="./">MailMessenger</a><span>Windows 桌面客户端</span></footer>
+</body>
+</html>
